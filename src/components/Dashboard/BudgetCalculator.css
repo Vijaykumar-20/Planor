@@ -1,0 +1,131 @@
+.budget-calculator {
+  padding: 24px;
+  width: 100%;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+.budget-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.budget-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.budget-title h3 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.budget-title h3 span {
+  color: var(--accent-purple);
+}
+
+.budget-summary {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.spent {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.total {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.progress-container {
+  margin-bottom: 24px;
+}
+
+.progress-bar-bg {
+  height: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(to right, var(--accent-purple), var(--accent-cyan));
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(155, 77, 255, 0.3);
+}
+
+.progress-stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.expense-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.breakdown-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.category-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.category-name {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.category-amount {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.budget-alert {
+  margin-top: 20px;
+  padding: 10px;
+  background: rgba(255, 0, 230, 0.1);
+  border: 1px solid rgba(255, 0, 230, 0.2);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--accent-pink);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.6; }
+  100% { opacity: 1; }
+}
+
+.animate-pulse {
+  animation: pulse 2s infinite;
+}
